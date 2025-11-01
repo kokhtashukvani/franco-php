@@ -1,0 +1,7 @@
+.wrapper{ width: 350px; padding: 20px; margin:0 auto; }
+.form-group{ margin-bottom: 15px; }
+.form-group label{ display: block; margin-bottom: 5px; }
+.form-group .form-control{ width: 100%; padding: 5px; }
+.form-group .help-block{ color: red; }
+.btn-primary{ background-color: #007bff; color: white; padding: 10px 15px; border: none; cursor: pointer; }
+.btn-primary:hover{ background-color: #0056b3; }
